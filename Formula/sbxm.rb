@@ -1,8 +1,8 @@
 class Sbxm < Formula
   desc "CLI for managing Docker Sandboxes: per-project setup and daily operations"
   homepage "https://github.com/crescware/sbxm"
-  url "https://github.com/crescware/sbxm/releases/download/v0.0.30/sbxm-aarch64-apple-darwin.tar.gz"
-  sha256 "6b326aef8eb7e3b20dcf340434359fcbed0cc5033000029716d236b3d6d56845"
+  url "https://github.com/crescware/sbxm/releases/download/v0.0.31/sbxm-aarch64-apple-darwin.tar.gz"
+  sha256 "a10a3cda795ccd3d371533555b819deb43d9910dbd51ea08d0936caa7d8a8515"
   license "MIT"
 
   depends_on arch: :arm64
